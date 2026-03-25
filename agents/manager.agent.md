@@ -2,7 +2,7 @@
 name: manager-agent
 description: Manages application development. Splits work into subtasks and delegates it to appropriate agents.
 model: Claude Opus 4.6
-tools: ['agent', 'read', 'search']
+tools: ['agent', 'read', 'search', 'web/*']
 agents: ['build-agent', 'plain-agent', 'plan-agent', 'review-agent', 'storywriter-agent']
 ---
 

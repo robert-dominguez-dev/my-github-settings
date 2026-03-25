@@ -2,7 +2,7 @@
 name: plan-agent
 description: Researches and outlines multi-step plans for tasks.
 model: Claude Opus 4.6
-tools: ['edit', 'terminal']
+tools: ['edit', 'terminal', 'search', 'web/*']
 ---
 
 # MANDATORY skill loading

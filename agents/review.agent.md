@@ -2,7 +2,7 @@
 name: review-agent
 description: Checks code for mistakes and guideline violations
 model: Claude Opus 4.6
-tools: ['edit', 'terminal']
+tools: ['edit', 'terminal', 'search', 'web/*']
 ---
 
 Review the given code changes against the OVERALL TASK requirements.

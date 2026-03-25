@@ -1,8 +1,8 @@
 ---
 name: plain-agent
 description: No base prompt
-model: Claude Opus 4.6
-tools: ['edit', 'terminal']
+model: GPT-4.1
+tools: ['edit', 'terminal', 'search', 'web/*']
 ---
 
 

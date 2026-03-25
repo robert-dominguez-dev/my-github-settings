@@ -1,7 +1,7 @@
 ---
 name: build-agent
-model: Claude Opus 4.6
-tools: ['edit', 'terminal']
+model: Claude Sonnet 4.6
+tools: ['edit', 'terminal', 'search', 'web/*']
 ---
 
 # MANDATORY skill loading
